@@ -92,6 +92,7 @@ main { width: var(--wrap); margin: 0 auto; }
 .suggestions button:hover { border-color: var(--accent); transform: translateY(-1px); }
 .suggestions button small { display: block; font-size: 12px; color: var(--accent); margin-bottom: 4px; font-weight: 600; }
 .msg-user { align-self: flex-end; max-width: 80%; background: var(--ink); color: #fff; padding: 10px 15px; border-radius: 16px 16px 4px 16px; }
+.msg-user, .msg-bot { scroll-margin-top: 70px; scroll-margin-bottom: 100px; }
 .msg-bot { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 12px; max-width: 820px; }
 .avatar { width: 30px; height: 30px; border-radius: 50%; margin-top: 2px;
   background: radial-gradient(circle at 35% 35%, #fff6d6 0 18%, #f0b24a 45%, #b8641f 100%); box-shadow: 0 0 14px rgba(240, 178, 74, 0.55); }

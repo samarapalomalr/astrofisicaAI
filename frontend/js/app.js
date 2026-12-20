@@ -129,7 +129,9 @@ async function send(text) {
   } finally {
     busy = false;
     $("#send").disabled = false;
-    box.scrollIntoView({ behavior: "smooth", block: "end" });
+    // mostra o começo da resposta (a caixa de pergunta fixa embaixo não pode cobrir o texto)
+    const r = box.getBoundingClientRect();
+    if (r.top < 70 || r.top > innerHeight - 220) box.scrollIntoView({ behavior: "smooth", block: r.height > innerHeight - 200 ? "start" : "end" });
   }
 }
 
