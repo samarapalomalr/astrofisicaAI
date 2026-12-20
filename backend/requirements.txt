@@ -1,0 +1,5 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pypdf==7.4.2   # fixo: o texto extraído (e o cache de embeddings) não muda entre máquinas
+numpy>=1.26
+google-genai>=1.0

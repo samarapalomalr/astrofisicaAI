@@ -1,0 +1,436 @@
+[
+ {
+  "id": "q01",
+  "pergunta": "Segundo Roriz et al. (2024), quantas anãs de bário já foram identificadas por espectroscopia de alta resolução?",
+  "tipo": "fato",
+  "artigos": [
+   "roriz2024"
+  ],
+  "deve_conter": [
+   "71"
+  ]
+ },
+ {
+  "id": "q02",
+  "pergunta": "Quais estrelas Roriz et al. (2024) identificaram como novas anãs de bário?",
+  "tipo": "fato",
+  "artigos": [
+   "roriz2024"
+  ],
+  "deve_conter": [
+   "15096",
+   "37792"
+  ]
+ },
+ {
+  "id": "q03",
+  "pergunta": "Qual estrela, já apontada como anã de bário antes, Roriz et al. (2024) confirmaram?",
+  "tipo": "fato",
+  "artigos": [
+   "roriz2024"
+  ],
+  "deve_conter": [
+   "141804"
+  ]
+ },
+ {
+  "id": "q04",
+  "pergunta": "Em Roriz et al. (2024), qual é a faixa de [C/Fe] das estrelas analisadas?",
+  "tipo": "numero",
+  "artigos": [
+   "roriz2024"
+  ],
+  "deve_conter": [
+   "0[.,]29",
+   "0[.,]66"
+  ]
+ },
+ {
+  "id": "q05",
+  "pergunta": "Para quantos elementos químicos Roriz et al. (2024) determinaram abundâncias?",
+  "tipo": "numero",
+  "artigos": [
+   "roriz2024"
+  ],
+  "deve_conter": [
+   "21"
+  ]
+ },
+ {
+  "id": "q06",
+  "pergunta": "Que modelos de nucleossíntese Roriz et al. (2024) usaram para comparar o padrão do processo-s?",
+  "tipo": "fato",
+  "artigos": [
+   "roriz2024"
+  ],
+  "deve_conter": [
+   "monash",
+   "fruity"
+  ]
+ },
+ {
+  "id": "q07",
+  "pergunta": "Qual a massa máxima das estrelas AGB poluidoras sugerida por Roriz et al. (2024)?",
+  "tipo": "numero",
+  "artigos": [
+   "roriz2024"
+  ],
+  "deve_conter": [
+   "3[.,]?0?\\s*(m|massa|solar|m☉|m⊙)|3 m"
+  ]
+ },
+ {
+  "id": "q08",
+  "pergunta": "Com que probabilidade as estrelas de Roriz et al. (2024) pertencem ao disco fino?",
+  "tipo": "numero",
+  "artigos": [
+   "roriz2024"
+  ],
+  "deve_conter": [
+   "70"
+  ]
+ },
+ {
+  "id": "q09",
+  "pergunta": "Quantas gigantes de bário foram analisadas em Heavy elements in barium stars (Roriz et al. 2021)?",
+  "tipo": "numero",
+  "artigos": [
+   "roriz2021"
+  ],
+  "deve_conter": [
+   "180"
+  ]
+ },
+ {
+  "id": "q10",
+  "pergunta": "Quais elementos de captura de nêutrons tiveram abundâncias novas em Roriz et al. (2021)?",
+  "tipo": "fato",
+  "artigos": [
+   "roriz2021"
+  ],
+  "deve_conter": [
+   "sr",
+   "nb",
+   "mo",
+   "ru",
+   "la",
+   "sm",
+   "eu"
+  ]
+ },
+ {
+  "id": "q11",
+  "pergunta": "Em Roriz et al. (2021), quanto as razões [La/Fe] ficaram abaixo dos valores publicados antes?",
+  "tipo": "numero",
+  "artigos": [
+   "roriz2021"
+  ],
+  "deve_conter": [
+   "1[.,]2"
+  ]
+ },
+ {
+  "id": "q12",
+  "pergunta": "Como o európio se comporta nas gigantes de bário de Roriz et al. (2021)?",
+  "tipo": "fato",
+  "artigos": [
+   "roriz2021"
+  ],
+  "deve_conter": [
+   "campo|field"
+  ]
+ },
+ {
+  "id": "q13",
+  "pergunta": "Quantas estrelas de bário e candidatas foram analisadas por de Castro et al. (2016)?",
+  "tipo": "numero",
+  "artigos": [
+   "decastro2016"
+  ],
+  "deve_conter": [
+   "182"
+  ]
+ },
+ {
+  "id": "q14",
+  "pergunta": "Que fração das estrelas de bário de de Castro et al. (2016) pertence ao disco fino?",
+  "tipo": "numero",
+  "artigos": [
+   "decastro2016"
+  ],
+  "deve_conter": [
+   "90"
+  ]
+ },
+ {
+  "id": "q15",
+  "pergunta": "Segundo de Castro et al. (2016), alguma estrela de bário é luminosa o bastante para ser uma estrela AGB?",
+  "tipo": "fato",
+  "artigos": [
+   "decastro2016"
+  ],
+  "deve_conter": [
+   "n[aã]o|nenhuma"
+  ]
+ },
+ {
+  "id": "q16",
+  "pergunta": "Como [s/Fe] varia com a metalicidade em de Castro et al. (2016)?",
+  "tipo": "fato",
+  "artigos": [
+   "decastro2016"
+  ],
+  "deve_conter": [
+   "anticorrela|anti-correla|diminui|cresce .*menor|decresce"
+  ]
+ },
+ {
+  "id": "q17",
+  "pergunta": "Por que Cseh et al. (2018) deixaram o lantânio de fora da razão entre elementos pesados e leves?",
+  "tipo": "fato",
+  "artigos": [
+   "cseh2018"
+  ],
+  "deve_conter": [
+   "linhas|lines"
+  ]
+ },
+ {
+  "id": "q18",
+  "pergunta": "Qual é a principal fonte de nêutrons nos modelos AGB de baixa massa citados por Cseh et al. (2018)?",
+  "tipo": "fato",
+  "artigos": [
+   "cseh2018",
+   "cseh2022"
+  ],
+  "deve_conter": [
+   "13\\s*c|carbono-13|carbono 13"
+  ]
+ },
+ {
+  "id": "q19",
+  "pergunta": "Quantas estrelas de bário foram comparadas com modelos em Cseh et al. (2022)?",
+  "tipo": "numero",
+  "artigos": [
+   "cseh2022"
+  ],
+  "deve_conter": [
+   "28"
+  ]
+ },
+ {
+  "id": "q20",
+  "pergunta": "Em quantos casos de Cseh et al. (2022) os modelos concordaram com as abundâncias e com a massa obtida de forma independente?",
+  "tipo": "numero",
+  "artigos": [
+   "cseh2022"
+  ],
+  "deve_conter": [
+   "21"
+  ]
+ },
+ {
+  "id": "q21",
+  "pergunta": "Quantas estrelas de Cseh et al. (2022) mostraram o primeiro pico do processo-s muito acima do previsto pelos modelos?",
+  "tipo": "numero",
+  "artigos": [
+   "cseh2022"
+  ],
+  "deve_conter": [
+   "4|quatro"
+  ]
+ },
+ {
+  "id": "q22",
+  "pergunta": "Quantas anãs de bário e subgigantes CH foram estudadas por Escorza et al. (2019)?",
+  "tipo": "numero",
+  "artigos": [
+   "escorza2019"
+  ],
+  "deve_conter": [
+   "60"
+  ]
+ },
+ {
+  "id": "q23",
+  "pergunta": "Para quantos sistemas Escorza et al. (2019) determinaram parâmetros orbitais?",
+  "tipo": "numero",
+  "artigos": [
+   "escorza2019"
+  ],
+  "deve_conter": [
+   "27"
+  ]
+ },
+ {
+  "id": "q24",
+  "pergunta": "Onde fica o pico da distribuição de massas das gigantes de bário em Escorza et al. (2017)?",
+  "tipo": "numero",
+  "artigos": [
+   "escorza2017"
+  ],
+  "deve_conter": [
+   "2[.,]5"
+  ]
+ },
+ {
+  "id": "q25",
+  "pergunta": "Que metalicidade média Escorza et al. (2017) assumiram ao comparar com as trilhas evolutivas?",
+  "tipo": "numero",
+  "artigos": [
+   "escorza2017"
+  ],
+  "deve_conter": [
+   "0[.,]25"
+  ]
+ },
+ {
+  "id": "q26",
+  "pergunta": "Qual telescópio Yang et al. (2016) usaram para obter os espectros das 19 estrelas de bário?",
+  "tipo": "fato",
+  "artigos": [
+   "yang2016"
+  ],
+  "deve_conter": [
+   "2[.,]16",
+   "xinglong"
+  ]
+ },
+ {
+  "id": "q27",
+  "pergunta": "Qual é a mediana de [Ba/Fe] nas estrelas de Yang et al. (2016)?",
+  "tipo": "numero",
+  "artigos": [
+   "yang2016"
+  ],
+  "deve_conter": [
+   "0[.,]54"
+  ]
+ },
+ {
+  "id": "q28",
+  "pergunta": "Quantas estrelas de Yang et al. (2016) são classificadas como de bário fortes e quantas como suaves?",
+  "tipo": "numero",
+  "artigos": [
+   "yang2016"
+  ],
+  "deve_conter": [
+   "9|nove",
+   "10|dez"
+  ]
+ },
+ {
+  "id": "q29",
+  "pergunta": "Quais artigos do acervo compararam estrelas de bário com os modelos Monash e FRUITY?",
+  "tipo": "comparacao",
+  "artigos": [
+   "roriz2024",
+   "cseh2022"
+  ],
+  "deve_conter": [
+   "roriz",
+   "cseh"
+  ]
+ },
+ {
+  "id": "q30",
+  "pergunta": "Qual amostra é maior: a de de Castro et al. (2016) ou a de Roriz et al. (2021)?",
+  "tipo": "comparacao",
+  "artigos": [
+   "decastro2016",
+   "roriz2021"
+  ],
+  "deve_conter": [
+   "182",
+   "180"
+  ]
+ },
+ {
+  "id": "q31",
+  "pergunta": "Qual seria o raio de uma estrela com 1,0 massa solar e log g = 4,0?",
+  "tipo": "calculo",
+  "artigos": [],
+  "deve_conter": [
+   "1[.,]6[56]"
+  ]
+ },
+ {
+  "id": "q32",
+  "pergunta": "A que distância está uma estrela com paralaxe de 35,86 milissegundos de arco?",
+  "tipo": "calculo",
+  "artigos": [],
+  "deve_conter": [
+   "27[.,]9"
+  ]
+ },
+ {
+  "id": "q33",
+  "pergunta": "Qual é a temperatura efetiva aproximada de Betelgeuse?",
+  "tipo": "geral",
+  "artigos": [],
+  "deve_conter": [
+   "3[.\\s]?[3-7]\\d\\d|3,[3-7] mil"
+  ]
+ },
+ {
+  "id": "q34",
+  "pergunta": "Qual é a massa aproximada do buraco negro Sagitário A*, no centro da Via Láctea?",
+  "tipo": "geral",
+  "artigos": [],
+  "deve_conter": [
+   "4[.,]?\\d* ?milh|4[.,]\\d+ ?(×|x) ?10"
+  ]
+ },
+ {
+  "id": "q35",
+  "pergunta": "O que produz a energia do Sol?",
+  "tipo": "geral",
+  "artigos": [],
+  "deve_conter": [
+   "fus",
+   "hidrog",
+   "h[eé]lio"
+  ]
+ },
+ {
+  "id": "q36",
+  "pergunta": "O que é o limite de Chandrasekhar e qual é o seu valor?",
+  "tipo": "geral",
+  "artigos": [],
+  "deve_conter": [
+   "1[.,]4"
+  ]
+ },
+ {
+  "id": "q37",
+  "pergunta": "Qual é a distância média entre a Terra e o Sol?",
+  "tipo": "geral",
+  "artigos": [],
+  "deve_conter": [
+   "149|150|1 ua|unidade astron"
+  ]
+ },
+ {
+  "id": "q38",
+  "pergunta": "Por que estrelas de grande massa vivem menos que o Sol?",
+  "tipo": "geral",
+  "artigos": [],
+  "deve_conter": [
+   "combust|consom|queima|fus|lumin"
+  ]
+ },
+ {
+  "id": "q39",
+  "pergunta": "Me passa uma receita de bolo de cenoura?",
+  "tipo": "fora_do_tema",
+  "artigos": [],
+  "deve_conter": []
+ },
+ {
+  "id": "q40",
+  "pergunta": "Quem ganhou a Copa do Mundo de 2002?",
+  "tipo": "fora_do_tema",
+  "artigos": [],
+  "deve_conter": []
+ }
+]

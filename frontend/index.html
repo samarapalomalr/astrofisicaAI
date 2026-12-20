@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AstrofísicaAI: assistente de astrofísica</title>
+  <meta name="description" content="Assistente de astrofísica com IA: responde perguntas sobre estrelas, galáxias e cosmologia e, em estrelas de bário e nucleossíntese, busca e cita artigos científicos. Com avaliação automática.">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="kicker">Assistente de astrofísica com IA</p>
+        <h1>AstrofísicaAI</h1>
+        <p class="dek">Pergunte sobre estrelas, galáxias, buracos negros ou cosmologia. Em estrelas de bário, processo-s e estrelas AGB, ele consulta artigos científicos e cita a página de cada informação.</p>
+        <div class="cta">
+          <a class="btn primary" href="#perguntar">Fazer uma pergunta</a>
+          <button class="btn ghost" type="button" data-goto="eval">Como ele é avaliado</button>
+        </div>
+      </div>
+      <figure class="hero-star">
+        <canvas id="star" aria-label="Estrela com a cor da temperatura escolhida"></canvas>
+        <figcaption>
+          <b id="r-name">Sol</b>
+          <span id="r-type">G2 V</span>
+          <span><span id="r-temp">5.772 K</span> · pico em <span id="r-peak">502 nm</span></span>
+        </figcaption>
+      </figure>
+    </div>
+    <section class="lab" aria-label="Laboratório de espectros">
+      <div class="lab-controls">
+        <div id="presets" class="presets" role="group" aria-label="Estrelas de exemplo"></div>
+        <label class="temp">Temperatura
+          <input id="temp" type="range" min="2800" max="30000" step="10" value="5772">
+        </label>
+        <label class="ba"><input id="barium" type="checkbox"> Estrela de bário</label>
+      </div>
+      <div class="spec-wrap">
+        <canvas id="spec" aria-label="Espectro da estrela, com a curva de Planck e as linhas de absorção"></canvas>
+        <div id="spec-tip" class="spec-tip" hidden></div>
+      </div>
+      <p class="lab-note">Arraste a temperatura e veja a cor da estrela e o pico de emissão mudarem (lei de Wien). As faixas escuras são linhas de absorção: passe o mouse para ver de que elemento vem cada uma. Com “estrela de bário”, as linhas de Ba II e Sr II ficam fortes, a assinatura do processo-s que os artigos do acervo estudam.</p>
+    </section>
+  </header>
+
+  <nav class="tabs" role="tablist" id="perguntar">
+    <button role="tab" data-tab="chat" aria-selected="true">Perguntar</button>
+    <button role="tab" data-tab="eval" aria-selected="false">Avaliação</button>
+    <button role="tab" data-tab="papers" aria-selected="false">Acervo</button>
+  </nav>
+
+  <main>
+    <section id="tab-chat" class="chat-layout" role="tabpanel">
+      <div class="conversation">
+        <div id="messages" class="messages" aria-live="polite">
+          <div id="empty" class="empty">
+            <p class="empty-lead">Comece por uma destas perguntas ou escreva a sua.</p>
+            <div id="suggestions" class="suggestions"></div>
+          </div>
+        </div>
+        <form id="ask" class="ask">
+          <label class="sr" for="q">Sua pergunta</label>
+          <textarea id="q" rows="1" maxlength="800" placeholder="Pergunte algo sobre astrofísica…"></textarea>
+          <button type="submit" id="send">Perguntar</button>
+        </form>
+        <p id="mode" class="mode"></p>
+      </div>
+      <aside class="sources" aria-label="Fontes citadas">
+        <h2>Fontes</h2>
+        <p id="sources-empty" class="muted">Quando a resposta usa os artigos do acervo, os trechos citados aparecem aqui, com a página e o link para o artigo.</p>
+        <ol id="sources"></ol>
+      </aside>
+    </section>
+
+    <section id="tab-eval" class="page" role="tabpanel" hidden>
+      <h2>Como sei que ele acerta?</h2>
+      <p class="lead">Escrevi 40 perguntas com a resposta conhecida: fatos e números de cada artigo, comparações entre artigos, contas, perguntas gerais de astrofísica e perguntas fora do tema, que ele deve recusar. Cada resposta é conferida automaticamente: o número certo aparece? Quando o fato vem de um artigo, ela cita esse artigo? Ela recusou só o que devia?</p>
+      <div id="eval"></div>
+    </section>
+
+    <section id="tab-papers" class="page" role="tabpanel" hidden>
+      <h2>Acervo</h2>
+      <p class="lead">Artigos de acesso aberto do arXiv. O texto não fica guardado no projeto: os PDFs são baixados do arXiv na hora de montar o índice, e o agente mostra só trechos curtos com o link para o original.</p>
+      <ul id="papers" class="papers"></ul>
+    </section>
+  </main>
+  <footer class="foot">Feito por <a href="https://github.com/samarapalomalr">Samara Paloma</a> · <a href="https://github.com/samarapalomalr/astrofisicaAI">código</a> · <a href="https://data-ai-portfolio-425i.vercel.app">portfólio</a></footer>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

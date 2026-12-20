@@ -1,0 +1,5 @@
+backend/data
+backend/.env
+backend/eval/resultados
+**/__pycache__
+.git
