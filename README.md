@@ -4,7 +4,7 @@ Um **assistente de astrofísica** com IA. Ele responde perguntas sobre estrelas,
 
 O foco do projeto é a parte que costuma faltar nesses assistentes: uma **avaliação automática** com 40 perguntas de resposta conhecida, que mede o acerto, as citações e as recusas de perguntas fora do tema.
 
-**Demo:** _(link do Render depois do deploy)_
+**Demo:** https://astrofisica-ai.onrender.com
 
 ## Como funciona
 
