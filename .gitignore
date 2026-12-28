@@ -3,5 +3,6 @@ __pycache__/
 .venv/
 backend/.env
 backend/data/
+.vercel/
 backend/eval/resultados/
 *.zip

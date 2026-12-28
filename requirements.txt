@@ -1,0 +1,4 @@
+# Só o que a API usa na Vercel (o índice já chega pronto do build). No computador, use backend/requirements.txt
+fastapi>=0.115
+numpy>=1.26
+google-genai>=1.0

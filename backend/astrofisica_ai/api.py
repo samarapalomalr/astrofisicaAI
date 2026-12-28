@@ -26,6 +26,18 @@ app = FastAPI(title="AstrofísicaAI")
 _hits: dict[str, deque] = defaultdict(deque)
 
 
+def _ip(request: Request) -> str:
+    """Endereço da pessoa, informado pela hospedagem. Sem isto, todos dividiriam o mesmo limite."""
+    h = request.headers
+    if os.getenv("VERCEL"):
+        ip = h.get("x-real-ip")
+    elif os.getenv("RENDER"):
+        ip = h.get("cf-connecting-ip") or h.get("x-forwarded-for", "").split(",")[0].strip()
+    else:
+        ip = None
+    return ip or (request.client.host if request.client else "?")
+
+
 def _rate_limit(ip: str, limit: int = 12, window: int = 600):
     q, now = _hits[ip], time.time()
     while q and now - q[0] > window:
@@ -74,7 +86,7 @@ def papers():
 
 @app.post("/api/chat")
 def chat(body: ChatIn, request: Request):
-    _rate_limit(request.client.host if request.client else "?")
+    _rate_limit(_ip(request))
     try:
         return agent_mod.ask(body.message.strip(), get_index(), body.history)
     except Exception as e:  # noqa: BLE001

@@ -74,9 +74,11 @@ python -m astrofisica_ai                # http://127.0.0.1:8000
 
 **Artigos particulares:** PDFs colocados em `backend/data/privado/` (por exemplo, os enviados por um orientador) entram no índice local depois de `python -m astrofisica_ai.build_index --sem-download`. Essa pasta nunca vai para o git nem para o deploy.
 
-## Deploy no Render
+## Publicar na Vercel
 
-O `render.yaml` cria o serviço a partir do `Dockerfile`. O build baixa os artigos e monta o índice; os embeddings são calculados quando o serviço sobe. Basta definir a variável `GEMINI_API_KEY` no painel do Render. Use uma chave de um projeto **sem faturamento** (nível gratuito). Há um limite de 12 perguntas a cada 10 minutos por IP para proteger a cota.
+Importe o repositório no painel da Vercel e defina a variável `GEMINI_API_KEY`. O `vercel.json` cuida do resto: o build baixa os artigos do arXiv e monta o índice (`montar_vercel.sh`), o site sai direto da CDN e a API roda como função (`api/index.py`). Os vetores da busca vêm prontos em `backend/embeddings/`. Use uma chave de um projeto **sem faturamento** (nível gratuito). Há um limite de 12 perguntas a cada 10 minutos por pessoa para proteger a cota.
+
+O `Dockerfile` e o `render.yaml` também publicam no Render, mas lá o plano gratuito dorme depois de 15 minutos sem visitas e leva cerca de 1 minuto para acordar.
 
 ## Estrutura
 

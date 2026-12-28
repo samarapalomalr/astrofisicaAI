@@ -183,7 +183,10 @@ def get_index() -> Index:
                 try:
                     from .embed import GeminiEmbedder
                     _index.embedder = GeminiEmbedder(key, os.getenv("GEMINI_EMBED_MODEL", "gemini-embedding-001"))
-                    threading.Thread(target=_build_embeddings, args=(_index,), daemon=True).start()
+                    if os.getenv("VERCEL"):  # vetores prontos no repositório: carrega já, em milissegundos
+                        _build_embeddings(_index)
+                    else:
+                        threading.Thread(target=_build_embeddings, args=(_index,), daemon=True).start()
                 except Exception as e:  # noqa: BLE001
                     EMBED_ERROR = f"{type(e).__name__}: {e}"[:300]
     return _index

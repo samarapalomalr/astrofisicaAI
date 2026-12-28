@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import logging
+import os
 import re
 import time
 from pathlib import Path
@@ -84,6 +85,13 @@ class GeminiEmbedder:
         hashes = [chunk_hash(c) for c in chunks]
         missing = [i for i, h in enumerate(hashes) if h not in cache]
         self.progress = (len(chunks) - len(missing), len(chunks))
+        if missing and os.getenv("VERCEL"):
+            # na função não dá para calcular aos poucos nem salvar: os poucos trechos sem vetor
+            # ficam com zero e continuam aparecendo pela busca por palavras
+            if len(missing) > 0.1 * len(chunks):
+                raise RuntimeError(f"{len(missing)} trechos sem vetor em backend/embeddings/")
+            zero = np.zeros(self.dim, dtype=np.float32)
+            return np.stack([cache.get(h, zero) for h in hashes])
         if missing:
             log.info("calculando embeddings de %d trechos (os outros %d vêm do cache)", len(missing),
                      len(chunks) - len(missing))
